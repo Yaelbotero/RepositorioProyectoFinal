@@ -216,10 +216,15 @@ public class ImageModel {
      * Retorna la matriz de simulación correspondiente al tipo de daltonismo.
      */
     private double[][] getSimulationMatrix(ColorBlindType type) {
-        return switch (type) {
-            case PROTANOPIA   -> PROTANOPIA_LMS;
-            case DEUTERANOPIA -> DEUTERANOPIA_LMS;
-            case TRITANOPIA   -> TRITANOPIA_LMS;
-        };
+    switch (type) {
+        case PROTANOPIA:
+            return PROTANOPIA_LMS;
+        case DEUTERANOPIA:
+            return DEUTERANOPIA_LMS;
+        case TRITANOPIA:
+            return TRITANOPIA_LMS;
+        default:
+            throw new IllegalArgumentException("Tipo no reconocido: " + type);
+        }
     }
 }
