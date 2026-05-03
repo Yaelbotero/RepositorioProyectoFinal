@@ -4,7 +4,6 @@
  */
 package modelo;
 
-package com.colorblindhelper.model;
 
 import javafx.scene.image.Image;
 import javafx.scene.image.PixelReader;
